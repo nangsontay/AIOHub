@@ -84,7 +84,3 @@ This is a UI prototype port, not the migrated session-transfer product. Real pro
 The template's npm audit currently reports 15 findings in CLI/test/lint tooling (9 low, 6 moderate); `npm audit --omit=dev` still includes 4 low CLI/deepmerge findings through npm's dependency classification; `npm audit fix` did not clear them. No forced major downgrades or unverified dependency overrides were applied.
 
 Official references: [React Native setup](https://reactnative.dev/docs/get-started-without-a-framework), [Fabric components](https://reactnative.dev/docs/fabric-native-components-introduction), [GeckoView](https://mozilla.github.io/geckoview/), [Android minor SDK configuration](https://developer.android.com/build#module-level).
-
-## Experiment lessons
-
-[Báo cáo thử nghiệm và bài học triển khai](docs/prototype-experiments-and-lessons.md) — kết quả iOS/Android/GeckoView, lỗi và cách xử lý, giới hạn bằng chứng, cùng các ca cần kiểm chứng cho app hoàn chỉnh.
